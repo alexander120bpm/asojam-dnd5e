@@ -1,8 +1,13 @@
 # Dungeons &amp; Dragons 5th Edition
-# "A Song of Joy and Mourning"
-## Dungeon Master
+
+### "A Song of Joy and Mourning"
+
+### Dungeon Master
+
 - Andrew
-## Players:
+
+### Players:
+
 - Alex
 - Geoffrey
 - Kristy
